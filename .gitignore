@@ -1,0 +1,4 @@
+.local_mysql/
+.local_mysql
+*.zip
+*.log
